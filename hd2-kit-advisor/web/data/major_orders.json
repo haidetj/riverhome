@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:39:15+00:00",
+  "generated_at": "2026-11-29T20:39:49+00:00",
   "orders": [
     {
       "id": 2730230368,
@@ -7,7 +7,7 @@
       "briefing": null,
       "description": null,
       "expires_at": null,
-      "expires_in_s": 116541,
+      "expires_in_s": 69661,
       "target_planets": [
         7,
         180,
