@@ -1,16 +1,15 @@
 {
-  "generated_at": "2026-12-04T08:00:59+00:00",
+  "generated_at": "2026-12-04T20:57:58+00:00",
   "orders": [
     {
-      "id": 2446177962,
+      "id": 2062577508,
       "title": "MAJOR ORDER",
-      "briefing": "Liberate the two targeted Voteless-held planets alongside SEAF troops. ",
+      "briefing": "Kill Voteless, Fleshmobs and Crushers and repel Illuminate attacks to sustain the SEAF advance. ",
       "description": null,
       "expires_at": null,
-      "expires_in_s": 30590,
+      "expires_in_s": 244078,
       "target_planets": [
-        138,
-        139
+        0
       ]
     }
   ]
