@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:44:34+00:00",
+  "generated_at": "2026-12-04T08:00:59+00:00",
   "orders": [
     {
       "id": 2446177962,
@@ -7,7 +7,7 @@
       "briefing": "Liberate the two targeted Voteless-held planets alongside SEAF troops. ",
       "description": null,
       "expires_at": null,
-      "expires_in_s": 117930,
+      "expires_in_s": 30590,
       "target_planets": [
         138,
         139
