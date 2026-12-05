@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:59:06+00:00",
+  "generated_at": "2026-12-05T20:39:36+00:00",
   "orders": [
     {
       "id": 2062577508,
@@ -7,7 +7,7 @@
       "briefing": "Kill Voteless, Fleshmobs and Crushers and repel Illuminate attacks to sustain the SEAF advance. ",
       "description": null,
       "expires_at": null,
-      "expires_in_s": 204388,
+      "expires_in_s": 158788,
       "target_planets": [
         0
       ]
