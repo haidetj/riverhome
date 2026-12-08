@@ -1,4 +1,18 @@
 {
-  "generated_at": "2026-12-08T02:15:32+00:00",
-  "orders": []
+  "generated_at": "2026-12-08T18:43:22+00:00",
+  "orders": [
+    {
+      "id": 3705693027,
+      "title": "MAJOR ORDER",
+      "briefing": "Hold one of the three designated planets in order to defend its citizens, and establish a vital stronghold of Managed Democracy against this surprise Automaton invasion.",
+      "description": null,
+      "expires_at": null,
+      "expires_in_s": 141781,
+      "target_planets": [
+        110,
+        112,
+        198
+      ]
+    }
+  ]
 }
