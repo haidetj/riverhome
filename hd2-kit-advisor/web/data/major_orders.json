@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-10T03:16:44+00:00",
+  "generated_at": "2026-12-10T23:01:32+00:00",
   "orders": [
     {
-      "id": 3705693027,
+      "id": 1718331013,
       "title": "MAJOR ORDER",
-      "briefing": "Hold one of the three designated planets in order to defend its citizens, and establish a vital stronghold of Managed Democracy against this surprise Automaton invasion.",
+      "briefing": "Hold one of two designated planets in order to impede the Automaton Armada’s route to Emeria, or liberate a recently-fallen world in order to save innocent citizens from biomass harvesting.",
       "description": null,
       "expires_at": null,
-      "expires_in_s": 24481,
+      "expires_in_s": 388322,
       "target_planets": [
-        110,
-        112,
-        198
+        67,
+        111,
+        112
       ]
     }
   ]
