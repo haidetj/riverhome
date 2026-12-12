@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:20:17+00:00",
+  "generated_at": "2026-12-12T09:43:28+00:00",
   "orders": [
     {
       "id": 1718331013,
@@ -7,7 +7,7 @@
       "briefing": "Hold one of two designated planets in order to impede the Automaton Armada’s route to Emeria, or liberate a recently-fallen world in order to save innocent citizens from biomass harvesting.",
       "description": null,
       "expires_at": null,
-      "expires_in_s": 329602,
+      "expires_in_s": 263492,
       "target_planets": [
         67,
         111,
