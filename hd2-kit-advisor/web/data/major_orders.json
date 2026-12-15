@@ -1,17 +1,16 @@
 {
-  "generated_at": "2026-12-14T14:25:51+00:00",
+  "generated_at": "2026-12-15T14:06:41+00:00",
   "orders": [
     {
-      "id": 1718331013,
+      "id": 2806738706,
       "title": "MAJOR ORDER",
-      "briefing": "Hold one of two designated planets in order to impede the Automaton Armada’s route to Emeria, or liberate a recently-fallen world in order to save innocent citizens from biomass harvesting.",
+      "briefing": "Hold Emeria and complete the required number of missions on worlds unlawfully stolen by Automatons in order to destroy the enemy armada and decisively end their biomass harvesting operations.",
       "description": null,
       "expires_at": null,
-      "expires_in_s": 73762,
+      "expires_in_s": 507723,
       "target_planets": [
-        67,
-        111,
-        112
+        0,
+        42
       ]
     }
   ]
