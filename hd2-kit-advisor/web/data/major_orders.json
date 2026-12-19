@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:08:23+00:00",
+  "generated_at": "2026-12-19T05:25:19+00:00",
   "orders": [
     {
       "id": 2806738706,
@@ -7,7 +7,7 @@
       "briefing": "Hold Emeria and complete the required number of missions on worlds unlawfully stolen by Automatons in order to destroy the enemy armada and decisively end their biomass harvesting operations.",
       "description": null,
       "expires_at": null,
-      "expires_in_s": 219633,
+      "expires_in_s": 193403,
       "target_planets": [
         0,
         42
