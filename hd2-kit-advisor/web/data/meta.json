@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:43:18+00:00",
+  "generated_at": "2026-12-22T00:46:00+00:00",
   "sources": {
     "planets": {
       "ok": true,
@@ -7,11 +7,11 @@
     },
     "campaign": {
       "ok": true,
-      "sha256": "2e83c4d3b992d4cc40300fc691f5a5b03cfd747060d20723e8477d80c9259c3e"
+      "sha256": "353d86b839161869f15d007aada95afa159b75d3124a220b873905025fe6f14e"
     },
     "status": {
       "ok": true,
-      "sha256": "b14d230261d1b8cccd6cc7fdd0602f352ee8923bda70a6bfa289753b9eeb4e44"
+      "sha256": "189c75edbf19b9451270ad79b1af652bf5ff14eb008bc9f9205683a953a9168f"
     },
     "major_orders": {
       "ok": true,
@@ -21,15 +21,15 @@
   "ok": true,
   "changed": false,
   "summary": {
-    "active_campaigns": 45,
-    "defenses": 3,
+    "active_campaigns": 44,
+    "defenses": 2,
     "mo_targets": 0,
-    "total_players": 43024,
+    "total_players": 44954,
     "faction_players": {
-      "automatons": 26942,
-      "terminids": 13008,
-      "illuminate": 3072,
-      "super_earth": 2
+      "terminids": 28411,
+      "illuminate": 4329,
+      "automatons": 12209,
+      "super_earth": 5
     }
   },
   "canary": {
