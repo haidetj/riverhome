@@ -1,4 +1,17 @@
 {
-  "generated_at": "2026-12-22T14:18:00+00:00",
-  "orders": []
+  "generated_at": "2026-12-22T23:15:59+00:00",
+  "orders": [
+    {
+      "id": 157359738,
+      "title": "MAJOR ORDER",
+      "briefing": "Reach and hold the designated planets in order to secure construction of production bays for the new Buzzard Bomber and its specialized anti-Tyranny payloads.",
+      "description": null,
+      "expires_at": null,
+      "expires_in_s": 240321,
+      "target_planets": [
+        110,
+        249
+      ]
+    }
+  ]
 }
