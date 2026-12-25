@@ -1,22 +1,23 @@
 {
   "campaigns": [
     {
-      "id": 249,
-      "name": "X-45",
-      "sector": "Ymir",
-      "biome": "swamp",
+      "id": 109,
+      "name": "Dolph",
+      "sector": "Nanos",
+      "biome": "moon",
       "owner": "automatons",
-      "players": 25451,
-      "health": 443382,
-      "max_health": 1000000,
-      "liberation": 55.662,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": true,
+      "players": 24605,
+      "health": 942313,
+      "max_health": 1050000,
+      "liberation": 10.256,
+      "is_defense": true,
+      "expires_at": "2026-12-26T16:01:57+00:00",
+      "is_mo_target": false,
       "hazards": [
-        "thick_fog"
+        "extreme_cold",
+        "meteor_storms"
       ],
-      "severity_load": 1
+      "severity_load": 5
     },
     {
       "id": 246,
@@ -24,12 +25,31 @@
       "sector": "Ymir",
       "biome": "winter",
       "owner": "automatons",
-      "players": 2058,
-      "health": 834700,
+      "players": 1640,
+      "health": 797753,
       "max_health": 850000,
-      "liberation": 1.8,
+      "liberation": 6.147,
       "is_defense": true,
-      "expires_at": "2026-12-26T23:39:20+00:00",
+      "expires_at": "2026-12-26T23:39:27+00:00",
+      "is_mo_target": false,
+      "hazards": [
+        "extreme_cold",
+        "blizzards"
+      ],
+      "severity_load": 4
+    },
+    {
+      "id": 141,
+      "name": "Alathfar XI",
+      "sector": "Akira",
+      "biome": "winter",
+      "owner": "illuminate",
+      "players": 1313,
+      "health": 943246,
+      "max_health": 950000,
+      "liberation": 0.711,
+      "is_defense": true,
+      "expires_at": "2026-12-27T12:38:37+00:00",
       "is_mo_target": false,
       "hazards": [
         "extreme_cold",
@@ -43,10 +63,10 @@
       "sector": "Akira",
       "biome": "swamp",
       "owner": "illuminate",
-      "players": 328,
-      "health": 500528,
+      "players": 672,
+      "health": 495392,
       "max_health": 1800000,
-      "liberation": 72.193,
+      "liberation": 72.478,
       "is_defense": false,
       "expires_at": null,
       "is_mo_target": false,
@@ -61,10 +81,10 @@
       "sector": "Hanzo",
       "biome": "winter",
       "owner": "illuminate",
-      "players": 107,
-      "health": 791782,
+      "players": 138,
+      "health": 789710,
       "max_health": 1000000,
-      "liberation": 20.822,
+      "liberation": 21.029,
       "is_defense": false,
       "expires_at": null,
       "is_mo_target": false,
@@ -80,10 +100,10 @@
       "sector": "Jin Xi",
       "biome": "crimsonmoor",
       "owner": "terminids",
-      "players": 1544,
-      "health": 1277475,
+      "players": 3125,
+      "health": 1352390,
       "max_health": 1500000,
-      "liberation": 14.835,
+      "liberation": 9.841,
       "is_defense": false,
       "expires_at": null,
       "is_mo_target": false,
@@ -98,10 +118,10 @@
       "sector": "Akira",
       "biome": "desolate",
       "owner": "illuminate",
-      "players": 42,
-      "health": 1633081,
+      "players": 45,
+      "health": 1632711,
       "max_health": 1800000,
-      "liberation": 9.273,
+      "liberation": 9.294,
       "is_defense": false,
       "expires_at": null,
       "is_mo_target": false,
@@ -117,9 +137,28 @@
       "sector": "Orion",
       "biome": "winter",
       "owner": "terminids",
-      "players": 2967,
+      "players": 5157,
       "health": 1000000,
       "max_health": 1000000,
+      "liberation": 0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [
+        "extreme_cold",
+        "blizzards"
+      ],
+      "severity_load": 4
+    },
+    {
+      "id": 72,
+      "name": "Julheim",
+      "sector": "Nanos",
+      "biome": "winter",
+      "owner": "automatons",
+      "players": 1798,
+      "health": 1600000,
+      "max_health": 1600000,
       "liberation": 0.0,
       "is_defense": false,
       "expires_at": null,
@@ -136,7 +175,7 @@
       "sector": "Sten",
       "biome": "desolate",
       "owner": "terminids",
-      "players": 895,
+      "players": 1119,
       "health": 1000000,
       "max_health": 1000000,
       "liberation": 0.0,
@@ -155,7 +194,7 @@
       "sector": "L'estrade",
       "biome": "tundra",
       "owner": "terminids",
-      "players": 806,
+      "players": 1111,
       "health": 3000000,
       "max_health": 3000000,
       "liberation": 0.0,
@@ -166,31 +205,12 @@
       "severity_load": 0
     },
     {
-      "id": 72,
-      "name": "Julheim",
-      "sector": "Nanos",
-      "biome": "winter",
-      "owner": "automatons",
-      "players": 700,
-      "health": 1600000,
-      "max_health": 1600000,
-      "liberation": 0.0,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": false,
-      "hazards": [
-        "extreme_cold",
-        "blizzards"
-      ],
-      "severity_load": 4
-    },
-    {
-      "id": 218,
-      "name": "Pherkad Secundus",
-      "sector": "Farsight",
-      "biome": "highlands",
+      "id": 211,
+      "name": "Nivel 43",
+      "sector": "Mirin",
+      "biome": "swamp",
       "owner": "terminids",
-      "players": 453,
+      "players": 444,
       "health": 1000000,
       "max_health": 1000000,
       "liberation": 0.0,
@@ -198,10 +218,9 @@
       "expires_at": null,
       "is_mo_target": false,
       "hazards": [
-        "thick_fog",
-        "rainstorms"
+        "thick_fog"
       ],
-      "severity_load": 2
+      "severity_load": 1
     },
     {
       "id": 124,
@@ -209,7 +228,7 @@
       "sector": "Falstaff",
       "biome": "desolate",
       "owner": "terminids",
-      "players": 348,
+      "players": 381,
       "health": 1000000,
       "max_health": 1000000,
       "liberation": 0.0,
@@ -223,12 +242,12 @@
       "severity_load": 5
     },
     {
-      "id": 211,
-      "name": "Nivel 43",
-      "sector": "Mirin",
-      "biome": "swamp",
+      "id": 218,
+      "name": "Pherkad Secundus",
+      "sector": "Farsight",
+      "biome": "highlands",
       "owner": "terminids",
-      "players": 325,
+      "players": 339,
       "health": 1000000,
       "max_health": 1000000,
       "liberation": 0.0,
@@ -236,46 +255,10 @@
       "expires_at": null,
       "is_mo_target": false,
       "hazards": [
-        "thick_fog"
+        "thick_fog",
+        "rainstorms"
       ],
-      "severity_load": 1
-    },
-    {
-      "id": 113,
-      "name": "Aesir Pass",
-      "sector": "Hydra",
-      "biome": "swamp",
-      "owner": "automatons",
-      "players": 322,
-      "health": 1000000,
-      "max_health": 1000000,
-      "liberation": 0.0,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": false,
-      "hazards": [
-        "thick_fog"
-      ],
-      "severity_load": 1
-    },
-    {
-      "id": 245,
-      "name": "Wasat",
-      "sector": "Ymir",
-      "biome": "toxic",
-      "owner": "automatons",
-      "players": 280,
-      "health": 2000000,
-      "max_health": 2000000,
-      "liberation": 0.0,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": false,
-      "hazards": [
-        "intense_heat",
-        "acid_storms"
-      ],
-      "severity_load": 4
+      "severity_load": 2
     },
     {
       "id": 157,
@@ -283,9 +266,9 @@
       "sector": "Andromeda",
       "biome": "crimsonmoor",
       "owner": "automatons",
-      "players": 255,
-      "health": 1000000,
-      "max_health": 1000000,
+      "players": 338,
+      "health": 2000000,
+      "max_health": 2000000,
       "liberation": 0.0,
       "is_defense": false,
       "expires_at": null,
@@ -301,7 +284,7 @@
       "sector": "Andromeda",
       "biome": "winter",
       "owner": "automatons",
-      "players": 224,
+      "players": 322,
       "health": 2600000,
       "max_health": 2600000,
       "liberation": 0.0,
@@ -315,12 +298,31 @@
       "severity_load": 4
     },
     {
+      "id": 245,
+      "name": "Wasat",
+      "sector": "Ymir",
+      "biome": "toxic",
+      "owner": "automatons",
+      "players": 267,
+      "health": 2000000,
+      "max_health": 2000000,
+      "liberation": 0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [
+        "intense_heat",
+        "acid_storms"
+      ],
+      "severity_load": 4
+    },
+    {
       "id": 159,
       "name": "Choohe",
       "sector": "Lacaille",
       "biome": "mesa",
       "owner": "automatons",
-      "players": 210,
+      "players": 262,
       "health": 1000000,
       "max_health": 1000000,
       "liberation": 0.0,
@@ -335,68 +337,12 @@
       "severity_load": 5
     },
     {
-      "id": 89,
-      "name": "Mog",
-      "sector": "Morgon",
-      "biome": "winter",
-      "owner": "illuminate",
-      "players": 187,
-      "health": 1000000,
-      "max_health": 1000000,
-      "liberation": 0.0,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": false,
-      "hazards": [
-        "extreme_cold",
-        "blizzards"
-      ],
-      "severity_load": 4
-    },
-    {
-      "id": 92,
-      "name": "Grafmere",
-      "sector": "Rictus",
-      "biome": "icemoss",
-      "owner": "illuminate",
-      "players": 164,
-      "health": 2100000,
-      "max_health": 2100000,
-      "liberation": 0.0,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": false,
-      "hazards": [
-        "extreme_cold"
-      ],
-      "severity_load": 2
-    },
-    {
-      "id": 185,
-      "name": "Karlia",
-      "sector": "Omega",
-      "biome": "desolate",
-      "owner": "illuminate",
-      "players": 133,
-      "health": 1400000,
-      "max_health": 1400000,
-      "liberation": -0.0,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": false,
-      "hazards": [
-        "intense_heat",
-        "fire_tornadoes"
-      ],
-      "severity_load": 5
-    },
-    {
       "id": 242,
       "name": "Ustotu",
       "sector": "Trigon",
       "biome": "desert",
       "owner": "automatons",
-      "players": 121,
+      "players": 216,
       "health": 1000000,
       "max_health": 1000000,
       "liberation": 0.0,
@@ -410,49 +356,12 @@
       "severity_load": 3
     },
     {
-      "id": 207,
-      "name": "Mintoria",
-      "sector": "Gellert",
-      "biome": "highlands",
-      "owner": "automatons",
-      "players": 115,
-      "health": 1300000,
-      "max_health": 1300000,
-      "liberation": 0.0,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": false,
-      "hazards": [
-        "thick_fog",
-        "rainstorms"
-      ],
-      "severity_load": 2
-    },
-    {
-      "id": 158,
-      "name": "Choepessa IV",
-      "sector": "Trigon",
-      "biome": "icemoss",
-      "owner": "automatons",
-      "players": 102,
-      "health": 3200000,
-      "max_health": 3200000,
-      "liberation": 0.0,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": false,
-      "hazards": [
-        "extreme_cold"
-      ],
-      "severity_load": 2
-    },
-    {
-      "id": 203,
-      "name": "Menkent",
-      "sector": "Hydra",
-      "biome": "desolate",
-      "owner": "automatons",
-      "players": 95,
+      "id": 89,
+      "name": "Mog",
+      "sector": "Morgon",
+      "biome": "winter",
+      "owner": "illuminate",
+      "players": 195,
       "health": 1000000,
       "max_health": 1000000,
       "liberation": 0.0,
@@ -460,10 +369,28 @@
       "expires_at": null,
       "is_mo_target": false,
       "hazards": [
-        "intense_heat",
-        "fire_tornadoes"
+        "extreme_cold",
+        "blizzards"
       ],
-      "severity_load": 5
+      "severity_load": 4
+    },
+    {
+      "id": 113,
+      "name": "Aesir Pass",
+      "sector": "Hydra",
+      "biome": "swamp",
+      "owner": "automatons",
+      "players": 183,
+      "health": 1000000,
+      "max_health": 1000000,
+      "liberation": 0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [
+        "thick_fog"
+      ],
+      "severity_load": 1
     },
     {
       "id": 182,
@@ -471,7 +398,7 @@
       "sector": "Hanzo",
       "biome": "mesa",
       "owner": "illuminate",
-      "players": 85,
+      "players": 180,
       "health": 1800000,
       "max_health": 1800000,
       "liberation": 0.0,
@@ -486,12 +413,12 @@
       "severity_load": 5
     },
     {
-      "id": 224,
-      "name": "RD-4",
-      "sector": "Rigel",
-      "biome": "moon",
-      "owner": "illuminate",
-      "players": 63,
+      "id": 203,
+      "name": "Menkent",
+      "sector": "Hydra",
+      "biome": "desolate",
+      "owner": "automatons",
+      "players": 173,
       "health": 1000000,
       "max_health": 1000000,
       "liberation": 0.0,
@@ -499,26 +426,65 @@
       "expires_at": null,
       "is_mo_target": false,
       "hazards": [
-        "extreme_cold",
-        "meteor_storms"
+        "intense_heat",
+        "fire_tornadoes"
       ],
       "severity_load": 5
     },
     {
-      "id": 114,
-      "name": "Aurora Bay",
-      "sector": "Valdis",
-      "biome": "tundra",
+      "id": 158,
+      "name": "Choepessa IV",
+      "sector": "Trigon",
+      "biome": "icemoss",
       "owner": "automatons",
-      "players": 56,
-      "health": 1600000,
-      "max_health": 1600000,
+      "players": 154,
+      "health": 3200000,
+      "max_health": 3200000,
       "liberation": 0.0,
       "is_defense": false,
       "expires_at": null,
       "is_mo_target": false,
-      "hazards": [],
-      "severity_load": 0
+      "hazards": [
+        "extreme_cold"
+      ],
+      "severity_load": 2
+    },
+    {
+      "id": 92,
+      "name": "Grafmere",
+      "sector": "Rictus",
+      "biome": "icemoss",
+      "owner": "illuminate",
+      "players": 141,
+      "health": 2100000,
+      "max_health": 2100000,
+      "liberation": 0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [
+        "extreme_cold"
+      ],
+      "severity_load": 2
+    },
+    {
+      "id": 201,
+      "name": "Meissa",
+      "sector": "Ymir",
+      "biome": "jungle",
+      "owner": "automatons",
+      "players": 123,
+      "health": 1000000,
+      "max_health": 1000000,
+      "liberation": 0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [
+        "volcanic_activity",
+        "rainstorms"
+      ],
+      "severity_load": 3
     },
     {
       "id": 156,
@@ -526,7 +492,7 @@
       "sector": "Andromeda",
       "biome": "toxic",
       "owner": "automatons",
-      "players": 53,
+      "players": 111,
       "health": 2000000,
       "max_health": 2000000,
       "liberation": 0.0,
@@ -545,7 +511,7 @@
       "sector": "Xzar",
       "biome": "magma",
       "owner": "automatons",
-      "players": 53,
+      "players": 99,
       "health": 2000000,
       "max_health": 2000000,
       "liberation": 0.0,
@@ -556,12 +522,160 @@
       "severity_load": 0
     },
     {
+      "id": 207,
+      "name": "Mintoria",
+      "sector": "Gellert",
+      "biome": "highlands",
+      "owner": "automatons",
+      "players": 95,
+      "health": 1300000,
+      "max_health": 1300000,
+      "liberation": 0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [
+        "thick_fog",
+        "rainstorms"
+      ],
+      "severity_load": 2
+    },
+    {
+      "id": 90,
+      "name": "Valmox",
+      "sector": "Rictus",
+      "biome": "crimsonmoor",
+      "owner": "illuminate",
+      "players": 90,
+      "health": 1900000,
+      "max_health": 1900000,
+      "liberation": 0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [
+        "ion_storms"
+      ],
+      "severity_load": 3
+    },
+    {
+      "id": 114,
+      "name": "Aurora Bay",
+      "sector": "Valdis",
+      "biome": "tundra",
+      "owner": "automatons",
+      "players": 71,
+      "health": 1600000,
+      "max_health": 1600000,
+      "liberation": 0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [],
+      "severity_load": 0
+    },
+    {
+      "id": 224,
+      "name": "RD-4",
+      "sector": "Rigel",
+      "biome": "moon",
+      "owner": "illuminate",
+      "players": 65,
+      "health": 1000000,
+      "max_health": 1000000,
+      "liberation": 0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [
+        "extreme_cold",
+        "meteor_storms"
+      ],
+      "severity_load": 5
+    },
+    {
+      "id": 94,
+      "name": "Oasis",
+      "sector": "Rictus",
+      "biome": "jungle",
+      "owner": "illuminate",
+      "players": 65,
+      "health": 1400000,
+      "max_health": 1400000,
+      "liberation": -0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [
+        "volcanic_activity",
+        "rainstorms"
+      ],
+      "severity_load": 3
+    },
+    {
+      "id": 70,
+      "name": "Blistica",
+      "sector": "Gellert",
+      "biome": "desolate",
+      "owner": "automatons",
+      "players": 56,
+      "health": 1000000,
+      "max_health": 1000000,
+      "liberation": 0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [
+        "intense_heat",
+        "fire_tornadoes"
+      ],
+      "severity_load": 5
+    },
+    {
+      "id": 185,
+      "name": "Karlia",
+      "sector": "Omega",
+      "biome": "desolate",
+      "owner": "illuminate",
+      "players": 53,
+      "health": 1400000,
+      "max_health": 1400000,
+      "liberation": -0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [
+        "intense_heat",
+        "fire_tornadoes"
+      ],
+      "severity_load": 5
+    },
+    {
+      "id": 205,
+      "name": "Merga IV",
+      "sector": "Valdis",
+      "biome": "winter",
+      "owner": "automatons",
+      "players": 48,
+      "health": 1000000,
+      "max_health": 1000000,
+      "liberation": 0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [
+        "extreme_cold",
+        "blizzards"
+      ],
+      "severity_load": 4
+    },
+    {
       "id": 229,
       "name": "Setia",
       "sector": "Omega",
       "biome": "mesa",
       "owner": "illuminate",
-      "players": 53,
+      "players": 36,
       "health": 1000000,
       "max_health": 1000000,
       "liberation": 0.0,
@@ -576,31 +690,12 @@
       "severity_load": 5
     },
     {
-      "id": 94,
-      "name": "Oasis",
-      "sector": "Rictus",
-      "biome": "jungle",
-      "owner": "illuminate",
-      "players": 50,
-      "health": 1400000,
-      "max_health": 1400000,
-      "liberation": -0.0,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": false,
-      "hazards": [
-        "volcanic_activity",
-        "rainstorms"
-      ],
-      "severity_load": 3
-    },
-    {
       "id": 262,
       "name": "K",
       "sector": "Trigon",
       "biome": "magma",
       "owner": "automatons",
-      "players": 31,
+      "players": 33,
       "health": 2000000,
       "max_health": 2000000,
       "liberation": 0.0,
@@ -611,49 +706,12 @@
       "severity_load": 0
     },
     {
-      "id": 70,
-      "name": "Blistica",
-      "sector": "Gellert",
-      "biome": "desolate",
-      "owner": "automatons",
-      "players": 30,
-      "health": 1000000,
-      "max_health": 1000000,
-      "liberation": 0.0,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": false,
-      "hazards": [
-        "intense_heat",
-        "fire_tornadoes"
-      ],
-      "severity_load": 5
-    },
-    {
-      "id": 90,
-      "name": "Valmox",
-      "sector": "Rictus",
-      "biome": "crimsonmoor",
-      "owner": "illuminate",
-      "players": 29,
-      "health": 1900000,
-      "max_health": 1900000,
-      "liberation": 0.0,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": false,
-      "hazards": [
-        "ion_storms"
-      ],
-      "severity_load": 3
-    },
-    {
       "id": 138,
       "name": "Alairt III",
       "sector": "Hanzo",
       "biome": "rainforest",
       "owner": "illuminate",
-      "players": 28,
+      "players": 23,
       "health": 2200000,
       "max_health": 2200000,
       "liberation": 0.0,
@@ -666,50 +724,12 @@
       "severity_load": 3
     },
     {
-      "id": 205,
-      "name": "Merga IV",
-      "sector": "Valdis",
-      "biome": "winter",
-      "owner": "automatons",
-      "players": 23,
-      "health": 1000000,
-      "max_health": 1000000,
-      "liberation": 0.0,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": false,
-      "hazards": [
-        "extreme_cold",
-        "blizzards"
-      ],
-      "severity_load": 4
-    },
-    {
-      "id": 181,
-      "name": "Hesoe Prime",
-      "sector": "Rigel",
-      "biome": "winter",
-      "owner": "illuminate",
-      "players": 15,
-      "health": 1000000,
-      "max_health": 1000000,
-      "liberation": 0.0,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": false,
-      "hazards": [
-        "extreme_cold",
-        "blizzards"
-      ],
-      "severity_load": 4
-    },
-    {
       "id": 231,
       "name": "Siemnot",
       "sector": "Xi Tauri",
       "biome": "rainforest",
       "owner": "illuminate",
-      "players": 13,
+      "players": 17,
       "health": 1000000,
       "max_health": 1000000,
       "liberation": 0.0,
@@ -722,12 +742,31 @@
       "severity_load": 3
     },
     {
+      "id": 181,
+      "name": "Hesoe Prime",
+      "sector": "Rigel",
+      "biome": "winter",
+      "owner": "illuminate",
+      "players": 14,
+      "health": 1000000,
+      "max_health": 1000000,
+      "liberation": 0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [
+        "extreme_cold",
+        "blizzards"
+      ],
+      "severity_load": 4
+    },
+    {
       "id": 187,
       "name": "Khandark",
       "sector": "Guang",
       "biome": "winter",
       "owner": "illuminate",
-      "players": 7,
+      "players": 11,
       "health": 1000000,
       "max_health": 1000000,
       "liberation": 0.0,
@@ -746,7 +785,7 @@
       "sector": "Rigel",
       "biome": "jungle",
       "owner": "illuminate",
-      "players": 6,
+      "players": 11,
       "health": 1000000,
       "max_health": 1000000,
       "liberation": 0.0,
@@ -758,6 +797,38 @@
         "rainstorms"
       ],
       "severity_load": 3
+    },
+    {
+      "id": 269,
+      "name": "Brilliance",
+      "sector": null,
+      "biome": "lush",
+      "owner": "super_earth",
+      "players": 5,
+      "health": 2000000,
+      "max_health": 2000000,
+      "liberation": 0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [],
+      "severity_load": 0
+    },
+    {
+      "id": 266,
+      "name": "Mox",
+      "sector": "Xzar",
+      "biome": "magma",
+      "owner": "terminids",
+      "players": 3,
+      "health": 2000000,
+      "max_health": 2000000,
+      "liberation": 0.0,
+      "is_defense": false,
+      "expires_at": null,
+      "is_mo_target": false,
+      "hazards": [],
+      "severity_load": 0
     },
     {
       "id": 273,
@@ -774,51 +845,19 @@
       "is_mo_target": false,
       "hazards": [],
       "severity_load": 0
-    },
-    {
-      "id": 269,
-      "name": "Brilliance",
-      "sector": null,
-      "biome": "lush",
-      "owner": "super_earth",
-      "players": 0,
-      "health": 2000000,
-      "max_health": 2000000,
-      "liberation": 0.0,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": false,
-      "hazards": [],
-      "severity_load": 0
-    },
-    {
-      "id": 266,
-      "name": "Mox",
-      "sector": "Xzar",
-      "biome": "magma",
-      "owner": "terminids",
-      "players": 0,
-      "health": 2000000,
-      "max_health": 2000000,
-      "liberation": 0.0,
-      "is_defense": false,
-      "expires_at": null,
-      "is_mo_target": false,
-      "hazards": [],
-      "severity_load": 0
     }
   ],
   "summary": {
-    "active_campaigns": 44,
-    "defenses": 1,
-    "mo_targets": 1,
-    "total_players": 38827,
+    "active_campaigns": 46,
+    "defenses": 3,
+    "mo_targets": 0,
+    "total_players": 45347,
     "faction_players": {
-      "automatons": 30179,
-      "illuminate": 1310,
-      "terminids": 7338,
-      "super_earth": 0
+      "automatons": 30594,
+      "illuminate": 3069,
+      "terminids": 11679,
+      "super_earth": 5
     }
   },
-  "generated_at": "2026-12-25T06:22:29+00:00"
+  "generated_at": "2026-12-25T18:47:56+00:00"
 }
