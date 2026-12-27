@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:34:16+00:00",
+  "generated_at": "2026-12-27T22:25:54+00:00",
   "orders": [
     {
       "id": 3805499761,
@@ -7,7 +7,7 @@
       "briefing": "Complete Missions on the designated planet in order to sabotage Automaton Armada logistics and immediately reduce Buzzard cooldowns, and liberate the specified planet to destroy enemy Mega Factories.",
       "description": null,
       "expires_at": null,
-      "expires_in_s": 276716,
+      "expires_in_s": 244886,
       "target_planets": [
         156,
         157
