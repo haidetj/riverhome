@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T07:20:59+00:00",
+  "generated_at": "2026-12-29T20:06:31+00:00",
   "orders": [
     {
-      "id": 3805499761,
+      "id": 3487111600,
       "title": "MAJOR ORDER",
-      "briefing": "Complete Missions on the designated planet in order to sabotage Automaton Armada logistics and immediately reduce Buzzard cooldowns, and liberate the specified planet to destroy enemy Mega Factories.",
+      "briefing": "Liberate one of the designated planets in order to procure critical payload reserves and enable fleetwide Buzzard Bomber deployment. The planet secured will determine which specialized payload is manufactured.",
       "description": null,
       "expires_at": null,
-      "expires_in_s": 126476,
+      "expires_in_s": 514852,
       "target_planets": [
-        156,
-        157
+        200,
+        245
       ]
     }
   ]
