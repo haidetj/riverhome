@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:59:35+00:00",
+  "generated_at": "2027-01-02T06:41:53+00:00",
   "orders": [
     {
       "id": 3487111600,
@@ -7,7 +7,7 @@
       "briefing": "Liberate one of the designated planets in order to procure critical payload reserves and enable fleetwide Buzzard Bomber deployment. The planet secured will determine which specialized payload is manufactured.",
       "description": null,
       "expires_at": null,
-      "expires_in_s": 256212,
+      "expires_in_s": 217562,
       "target_planets": [
         200,
         245
